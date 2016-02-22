@@ -54,4 +54,3 @@ First steps at NRAO:
 
 **NRAO (project "14A-425"):**
 - 14A-425_sb29272092_1.56821.73800049769
-- 
