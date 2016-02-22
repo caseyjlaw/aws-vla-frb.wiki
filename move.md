@@ -1,5 +1,11 @@
 # Data to be moved
 
+The 200 TB of data are kept in SDM format (defined by the telescope operators, the [NRAO](nrao.edu)). A typical observation is about 2 hours long and 2 TB is size. This takes some time to move!
+
+Data are currently stored in two places. The [NRAO archive](archive.nrao.edu) and at [NERSC](nersc.gov). The basic steps for transferring to AWS are described in these gists:
+- [Moving data from NERSC to AWS](https://gist.github.com/caseyjlaw/69a431fafe06e28757da)
+- [Moving data from NRAO archive to AWS S3](https://gist.github.com/caseyjlaw/94145fb15a8ae49d1ba5)
+
 **NERSC:**
 - ~~128ch_002.56548.49649064815/~~
 - 13B-409_sb25456623_1.56552.49599773148/
@@ -42,3 +48,4 @@
 - 13B-409_sb28575898_1_000.56644.005653229164/
 
 **NRAO:**
+- (TBD)
