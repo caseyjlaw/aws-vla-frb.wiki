@@ -7,7 +7,7 @@ Data are currently stored in two places. The [NRAO archive](archive.nrao.edu) an
 - [Moving data from NRAO archive to AWS S3](https://gist.github.com/caseyjlaw/94145fb15a8ae49d1ba5)
 
 First steps:
-- [Get an account at NRAO](https://science.nrao.edu/facilities/vla/docs/manuals/computing-resources/accounts)
+- Get an account at [NRAO](https://science.nrao.edu/facilities/vla/docs/manuals/computing-resources/accounts) or NERSC
 - Get AWS credentials set (new IAM per person)
 - Install AWS CLI or boto
 
