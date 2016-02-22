@@ -1,49 +1,18 @@
 # aws-vla-frb wiki
 ## Searching 200 TB of data for Fast Radio Bursts in AWS
 
-***
 
-### Data to be moved
-
-**NERSC:**
-- ~~128ch_002.56548.49649064815/~~
-- 13B-409_sb25456623_1.56552.49599773148/
-- 13B-409_sb25456623_1_000.56553.49328289352/
-- ~~13B-409_sb25461064_1.56551.4985953125/~~
-- 13B-409_sb25461064_1.56554.490488344905/
-- 13B-409_sb25461064_1_000.56555.48764857639/
-- 13B-409_sb25461064_4.56669.13516211805/
-- 13B-409_sb25461064_4_000.56670.21525173611/
-- 13B-409_sb25705962_1.56668.22075957176/
-- 13B-409_sb25785096_2.56560.24557820602/
-- 13B-409_sb25785146_2.56560.079294421295/
-- 13B-409_sb25785146_2.56561.076548958335/
-- 13B-409_sb25785196_2.56560.442762962964/
-- 13B-409_sb25785196_2.56561.440254201385/
-- 13B-409_sb28527248_1.56623.57228267361/
-- 13B-409_sb28527248_1_000.56618.58590640046/
-- 13B-409_sb28527248_1_001.56614.666664965276/
-- 13B-409_sb28527248_1_002.56615.59423953704/
-- 13B-409_sb28550658_1.56638.57284288194/
-- 13B-409_sb28550658_1.56639.5701624537/
-- 13B-409_sb28573284_1.56635.581037766206/
-- 13B-409_sb28575832_1.56644.999634872685/
-- 13B-409_sb28575832_1.56649.04421085648/
-- 13B-409_sb28575832_1.56660.93861438657/
-- 13B-409_sb28575832_1_000.56645.95519633102/
-- 13B-409_sb28575832_1_000.56649.892205069445/
-- 13B-409_sb28575832_1_000.56661.9358694213/
-- 13B-409_sb28575832_1_001.56646.966278437496/
-- 13B-409_sb28575832_1_001.56653.86410747685/
-- 13B-409_sb28575832_1_001.56662.92287929398/
-- 13B-409_sb28575832_1_002.56648.04692324074/
-- 13B-409_sb28575832_1_002.56654.892693946764/
-- 13B-409_sb28575832_1_003.56655.87961295139/
-- 13B-409_sb28575832_1_004.56658.04036328704/
-- 13B-409_sb28575832_1_005.56660.031321875/
-- 13B-409_sb28575898_1.56642.97746224537/
-- 13B-409_sb28575898_1.56653.03212898148/
-- 13B-409_sb28575898_1.56663.97199675926/
-- 13B-409_sb28575898_1_000.56644.005653229164/
-
-**NRAO:**
+### Plan
+- [Move data](move)
+  - AWS S3 bucket in place for public data set (`ska-vla-frb-pbs`).
+  - All in NRAO archive, but we'd like to reduce the data transfer load there.
+  - Some (~60 TB?) at NERSC, all of which should be copied to AWS.
+  - It would be nice to publicize the availability of this somehow.
+- [Search data](search)
+  - `docker-machine` can provision AWS instances.
+  - Docker image in place for search pipeline software.
+  - Will need to set up persistent storage (AWS EBS) to hold visibility data and candidate files.
+  - Could set up search pipeline that auto-detects data and next scan for processing.
+  - Need process for saving snapshots, cleaning up old ones (to save $), and keeping track of search products
+- [Visualize results](visualize)
+  - Jupyter notebook for interactive plot with merged candidate results.
