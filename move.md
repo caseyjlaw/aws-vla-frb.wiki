@@ -6,10 +6,10 @@ Data are currently stored in two places. The [NRAO archive](archive.nrao.edu) an
 - [Moving data from NERSC to AWS](https://gist.github.com/caseyjlaw/69a431fafe06e28757da)
 - [Moving data from NRAO archive to AWS S3](https://gist.github.com/caseyjlaw/94145fb15a8ae49d1ba5)
 
-First steps at NRAO:
+First steps:
 - [Get an account at NRAO](https://science.nrao.edu/facilities/vla/docs/manuals/computing-resources/accounts)
-- Get AWS credentials set
-- Install AWS CLI (or boto?) at NRAO
+- Get AWS credentials set (new IAM per person)
+- Install AWS CLI or boto
 
 **NERSC (project "13B-409"):**
 - ~~128ch_002.56548.49649064815/~~
