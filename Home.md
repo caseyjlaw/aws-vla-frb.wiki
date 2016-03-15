@@ -16,3 +16,5 @@
   - Need process for saving snapshots, cleaning up old ones (to save $), and keeping track of search products
 - [Visualize results](visualize)
   - Jupyter notebook for interactive plot with merged candidate results.
+
+[Comparison of docker containers and virtual machines](http://stackoverflow.com/questions/16047306/how-is-docker-different-from-a-normal-virtual-machine)
